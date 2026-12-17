@@ -1,0 +1,4 @@
+interface:
+  display_name: "/video-explainer-plus"
+  short_description: "Turn any topic, paper, codebase, or URL into a deep 1-to-10-minute chaptered explainer video in Motion, Illustrated, 3D, or Hybrid style with parallel cached rendering, 12-check QA, and a chaptered review console."
+  default_prompt: "Use $video-explainer-plus to turn this topic into a deep, high-clarity chaptered explainer video (up to 10 minutes). Draft blueprint.md first, verify every fact, build shared.js plus parallel chapter graphics, pass 12/12 QA, and open the chaptered review console."
