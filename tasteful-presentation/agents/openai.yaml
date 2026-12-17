@@ -1,0 +1,4 @@
+interface:
+  display_name: "/tasteful-presentation"
+  short_description: "Build editorial, native-4K, self-contained interactive HTML presentations for any topic, slide count, or audience with thesis headlines, plain-language clarity, Step-0 progressive focus, and automated Chrome QA."
+  default_prompt: "Use $tasteful-presentation to design and build an editorial, native-4K offline HTML presentation tailored to my topic, slide count, and audience. Align on the outline first, craft diagram-first slides with Step-0 progressive focus, apply the 30% copy cut, and pass headless Chrome QA before sharing."
